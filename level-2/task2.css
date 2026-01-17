@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.menu {
+  background-color: #222;
+  padding: 10px;
+}
+
+.menu a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .menu a {
+    display: block;
+    margin: 10px 0;
+  }
+}
